@@ -1,0 +1,12 @@
+raw_data FOLDER
+
+data_experts.csv
+This file contains 129 rows representing pairs of threatened endemic species (TES) and invasive alien species (IAS) that are described as antagonistic by local experts. This status was established from empirical evidence collected during several decades of field work and was retrieved in national action and conservation plans (Tab. S1) produced by the French National Botanical Conservatory of Mascarin (Saint-Leu, Réunion Island). 
+tax_id is a species name code, refer to species_information_157_sp.csv in the data folder for the full binomial name of the species. 
+
+data_lhs_traits_ias_tes.csv
+This file is a subset of the TREFL database (Adrien et al., 2025). It contains measured trait values (mean specific leaf area (SLA), maximum height (Hmax) and mean seed mass) for 25 invasive alien species (IAS) and 20 threatened endemic species (TES). The biogeographical status is precised for each species, either TES or IAS. 
+tax_id is a species name code, refer to species_information_157_sp.csv in the data folder for the full binomial name of the species. 
+
+dataset_147_forest_plots.csv
+This file contains forest inventory data for 2,634 occurrence records across 275 species, sampled in 147 plots throughout Réunion Island between November 2023 and July 2024. For each species at each site, the total number of censused individuals is specified, as well as the sampled area. 

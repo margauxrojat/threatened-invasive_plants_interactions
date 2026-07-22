@@ -1,0 +1,6 @@
+"model","deviance","pdev","add_dev"
+"null",29358,0,NA
+"site + sp",24703,20,20
+"site + sp + sp*env",15384,60,40
+"site + sp + sp*env + sp*lat",13522,68,8
+"saturated",6185,100,32

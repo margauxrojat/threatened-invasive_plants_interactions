@@ -1,0 +1,158 @@
+"tax_id","binomial_name","family","biogeo_status","iucn_status_2023"
+"ABUEXS","Abutilon exstipulare (Cav.) G. Don","Malvaceae","Threatened endemic","CR"
+"ACAINT","Acalypha integrifolia Willd.","Euphorbiaceae","Non-threatened native","LC"
+"ACHASP","Achyranthes aspera L.","Amaranthaceae","Non-invasive alien",NA
+"AGASAL","Agarista salicifolia (Comm. ex Lam.) G. Don","Ericaceae","Non-threatened native","LC"
+"AGERIP","Ageratina riparia (Regel) R.M. King et H. Rob.","Asteraceae","Invasive alien",NA
+"ALBLEB","Albizia lebbeck (L.) Benth.","Fabaceae","Invasive alien",NA
+"ALLBOR","Allophylus borbonicus (J.F. Gmel.) F. Friedmann","Sapindaceae","Non-threatened native","LC"
+"ALSBOR","Alsophila borbonica (Desv.) R.M. Tryon","Cyatheaceae","Non-threatened native","LC"
+"ALSCEL","Alsophila celsa R.M. Tryon","Cyatheaceae","Non-threatened native","LC"
+"ALSGLA","Alsophila glaucifolia R.M. Tryon","Cyatheaceae","Non-threatened native","LC"
+"ANTBOR","Antirhea borbonica J.F. Gmel.","Rubiaceae","Non-threatened native","LC"
+"ANTMAD","Antidesma madagascariense Lam.","Phyllanthaceae","Non-threatened native","LC"
+"APHTHE","Aphloia theiformis (Vahl) Benn.","Aphloiaceae","Non-threatened native","LC"
+"APODIM","Apodytes dimidiata E. Mey. ex Arn.","Metteniusaceae","Non-threatened native","LC"
+"ARDCRE","Ardisia crenata Sims","Primulaceae","Invasive alien",NA
+"ASYGAN","Asystasia gangetica (L.) T. Anderson","Acanthaceae","Invasive alien",NA
+"BADBAR","Badula barthesia (Lam.) A. DC.","Primulaceae","Non-threatened native","LC"
+"BADBOR","Badula borbonica A. DC.","Primulaceae","Non-threatened native","LC"
+"BADFRA","Badula fragilis Bosser et Coode","Primulaceae","Threatened endemic","VU"
+"BADGRA","Badula grammisticta (Cordem.) Coode","Primulaceae","Non-threatened native","LC"
+"BERBOR","Bertiera borbonica A. Rich. ex DC.","Rubiaceae","Non-threatened native","LC"
+"BLOPUB","Blotiella pubescens (Willd. ex Kaulf.) R.M. Tryon","Dennstaedtiaceae","Non-threatened native","LC"
+"BOEMAC","Boehmeria macrophylla Hornem.","Urticaceae","Non-threatened native","LC"
+"CALTAC","Calophyllum tacamahaca Willd.","Calophyllaceae","Non-threatened native","LC"
+"CASCOR","Casearia coriacea Vent.","Salicaceae","Non-threatened native","LC"
+"CENMOL","Centrosema molle Mart. ex Benth.","Fabaceae","Non-invasive alien",NA
+"CHACOR","Chassalia corallioides (Cordem.) Verdc.","Rubiaceae","Non-threatened native","LC"
+"CHAGAE","Chassalia gaertneroides (Cordem.) Verdc.","Rubiaceae","Non-threatened native","LC"
+"CLAGLA","Claoxylon glandulosum Boivin ex Baill.","Euphorbiaceae","Non-threatened native","LC"
+"CLAPAR","Claoxylon parviflorum A. Juss.","Euphorbiaceae","Non-threatened native","LC"
+"CLASET","Claoxylon setosum Coode","Euphorbiaceae","Threatened endemic","VU"
+"CNEGLA","Cnestis glabra Lam.","Connaraceae","Non-threatened native","LC"
+"COFMAU","Coffea mauritiana Lam.","Rubiaceae","Non-threatened native","LC"
+"COPBOR","Coptosperma borbonicum (Hend. et Andr.Hend.) De Block","Rubiaceae","Threatened endemic","EN"
+"CORINT","Cordemoya integrifolia (Willd.) Pax","Euphorbiaceae","Non-threatened native","LC"
+"CORMAU","Cordyline mauritiana (Lam.) J.F. Macbr.","Asparagaceae","Non-threatened native","LC"
+"COSPIN","Cossinia pinnata Comm. ex Lam.","Sapindaceae","Non-threatened native","LC"
+"DANFRA","Danais fragrans (Lam.) Pers.","Rubiaceae","Non-threatened native","LC"
+"DESINC","Desmodium incanum (G. Mey.) DC.","Fabaceae","Non-invasive alien",NA
+"DESINT","Desmodium intortum (Mill.) Urb.","Fabaceae","Invasive alien",NA
+"DIOBOR","Diospyros borbonica I. Richardson","Ebenaceae","Threatened endemic","EN"
+"DOMACU","Dombeya acutangula Cav.","Malvaceae","Threatened endemic","VU"
+"DOMBLA","Dombeya blattiolens Frapp. ex Cordem.","Malvaceae","Threatened endemic","VU"
+"DOMFIC","Dombeya ficulnea Baill.","Malvaceae","Non-threatened native","LC"
+"DOMPOP","Dombeya populnea (Cav.) Baill.","Malvaceae","Threatened endemic","CR"
+"DORAPE","Doratoxylon apetalum (Poir.) Radlk.","Sapindaceae","Non-threatened native","LC"
+"DRAREF","Dracaena reflexa Lam.","Asparagaceae","Non-threatened native","LC"
+"DRYCAU","Drypetes caustica (Frapp. ex Cordem.) Airy Shaw","Putranjivaceae","Threatened endemic","EN"
+"EHRCYM","Ehretia cymosa Thonn.","Ehretiaceae","Non-invasive alien",NA
+"ELAORI","Elaeodendron orientale Jacq.","Celastraceae","Non-threatened native","LC"
+"ELEMOL","Elephantopus mollis Kunth","Asteraceae","Non-invasive alien",NA
+"ERIJAP","Eriobotrya japonica (Thunb.) Lindl.","Rosaceae","Invasive alien",NA
+"ERIKAR","Erigeron karvinskianus DC.","Asteraceae","Invasive alien",NA
+"ERIREU","Erica reunionensis E.G.H. Oliv.","Ericaceae","Non-threatened native","LC"
+"ERYHYP","Erythroxylum hypericifolium Lam.","Erythroxylaceae","Threatened endemic","VU"
+"ERYLAU","Erythroxylum laurifolium Lam.","Erythroxylaceae","Non-threatened native","LC"
+"ERYSID","Erythroxylum sideroxyloides Lam.","Erythroxylaceae","Non-threatened native","LC"
+"EUGBOS","Eugenia bosseri J. Guého et A.J. Scott","Myrtaceae","Non-threatened native","LC"
+"EUGBUX","Eugenia buxifolia Lam.","Myrtaceae","Non-threatened native","LC"
+"EUGMES","Eugenia mespiloides Lam.","Myrtaceae","Threatened endemic","VU"
+"FAUSAL","Faujasia salicifolia (Pers.) C. Jeffrey","Asteraceae","Non-threatened native","LC"
+"FERBUX","Fernelia buxifolia Lam.","Rubiaceae","Threatened endemic","EN"
+"FICDEN","Ficus densifolia Miq.","Moraceae","Non-threatened native","LC"
+"FICMAU","Ficus mauritiana Lam.","Moraceae","Non-threatened native","LC"
+"FICREF","Ficus reflexa Thunb.","Moraceae","Non-threatened native","LC"
+"FICRUB","Ficus rubra Vahl","Moraceae","Non-threatened native","LC"
+"FOEMAU","Foetidia mauritiana Lam.","Lecythidaceae","Threatened endemic","CR"
+"FORRAC","Forgesia racemosa J.F. Gmel.","Escalloniaceae","Non-threatened native","LC"
+"FUCBOL","Fuchsia boliviana Carrière","Onagraceae","Invasive alien",NA
+"FURFOE","Furcraea foetida (L.) Haw.","Asparagaceae","Invasive alien",NA
+"GAEVAG","Gaertnera vaginata Lam.","Rubiaceae","Non-threatened native","LC"
+"GENBOR","Geniostoma borbonicum (Lam.) Spreng.","Loganiaceae","Non-threatened native","LC"
+"GRABOR","Grangeria borbonica Lam.","Chrysobalanaceae","Non-threatened native","LC"
+"GREROB","Grevillea robusta A. Cunn. ex R. Br.","Proteaceae","Non-invasive alien",NA
+"HEDCOC","Hedychium coccineum Buch.-Ham. ex Sm.","Zingiberaceae","Invasive alien",NA
+"HEDGAR","Hedychium gardnerianum Sheppard ex Ker Gawl.","Zingiberaceae","Invasive alien",NA
+"HERMAS","Hernandia mascarenensis (Meisn.) Kubitzki","Hernandiaceae","Threatened endemic","CR"
+"HIBBOR","Hibiscus boryanus DC.","Malvaceae","Non-threatened native","LC"
+"HIBCOL","Hibiscus columnaris Cav.","Malvaceae","Threatened endemic","CR"
+"HIPBEN","Hiptage benghalensis (L.) Kurz","Malpighiaceae","Invasive alien",NA
+"HOMPAN","Homalium paniculatum (Lam.) Benth.","Salicaceae","Non-threatened native","LC"
+"HUBAMB","Hubertia ambavilla Bory","Asteraceae","Non-threatened native","LC"
+"HYOIND","Hyophorbe indica Gaertn.","Arecaceae","Non-threatened native","LC"
+"HYPLAN","Hypericum lanceolatum Lam.","Hypericaceae","Non-threatened native","LC"
+"INDAMM","Indigofera ammoxylum (DC.) Polhill","Fabaceae","Threatened endemic","CR"
+"KALPIN","Kalanchoe pinnata (Lam.) Pers.","Crassulaceae","Invasive alien",NA
+"LABCAL","Labourdonnaisia calophylloides Bojer","Sapotaceae","Non-threatened native","LC"
+"LANCAM","Lantana camara L.","Verbenaceae","Invasive alien",NA
+"LEULEU","Leucaena leucocephala (Lam.) de Wit","Fabaceae","Invasive alien",NA
+"LIGROB","Ligustrum robustum Blume","Oleaceae","Invasive alien",NA
+"LITGLU","Litsea glutinosa (Lour.) C.B. Rob.","Lauraceae","Invasive alien",NA
+"MAIBOR","Maillardia borbonica Duch.","Moraceae","Non-threatened native","LC"
+"MEGMAX","Megathyrsus maximus (Jacq.) B.K. Simon et S.W.L. Jacobs","Poaceae","Invasive alien",NA
+"MELBOR","Melicope borbonica (Bory) T.G. Hartley","Rutaceae","Non-threatened native","LC"
+"MEMCON","Memecylon confusum Blume","Melastomataceae","Non-threatened native","LC"
+"MICCRE","Miconia crenata (Vahl) Michelang.","Melastomataceae","Invasive alien",NA
+"MIMBAL","Mimusops balata (Aubl.) C.F. Gaertn.","Sapotaceae","Non-threatened native","LC"
+"MOLALT","Molinaea alternifolia Willd.","Sapindaceae","Non-threatened native","LC"
+"MONAMP","Monimia amplexicaulis Lorence","Monimiaceae","Non-threatened native","LC"
+"MONROT","Monimia rotundifolia Thouars","Monimiaceae","Non-threatened native","LC"
+"NORBRO","Noronhia broomeana Horne ex Oliv.","Oleaceae","Non-threatened native","LC"
+"NUXVER","Nuxia verticillata Lam.","Stilbaceae","Non-threatened native","LC"
+"OBEFIC","Obetia ficifolia (Poir.) Gaudich.","Urticaceae","Threatened endemic","EN"
+"OCHBOR","Ochrosia borbonica J.F. Gmel.","Apocynaceae","Threatened endemic","VU"
+"OCOOBT","Ocotea obtusata (Nees) Kosterm.","Lauraceae","Non-threatened native","LC"
+"OLAPSI","Olax psittacorum (Lam.) Vahl","Olacaceae","Threatened endemic","VU"
+"OLEEUR","Olea europaea L.","Oleaceae","Non-threatened native","LC"
+"OLELAN","Olea lancea Lam.","Oleaceae","Non-threatened native","LC"
+"PANMON","Pandanus montanus Bory","Pandanaceae","Non-threatened native","LC"
+"PANPUR","Pandanus purpurascens Thouars","Pandanaceae","Non-threatened native","LC"
+"PANSYL","Pandanus sylvestris Bory","Pandanaceae","Non-threatened native","LC"
+"PASSUB","Passiflora suberosa L.","Passifloraceae","Invasive alien",NA
+"PHYPHI","Phyllanthus phillyreifolius Poir.","Phyllanthaceae","Non-threatened native","LC"
+"PIPBOR","Piper borbonense (Miq.) C. DC.","Piperaceae","Non-threatened native","LC"
+"PITDUL","Pithecellobium dulce (Roxb.) Benth.","Fabaceae","Non-invasive alien",NA
+"PITSEN","Pittosporum senacia Putt.","Pittosporaceae","Non-threatened native","LC"
+"PLEPAC","Pleurostylia pachyphloea Tul.","Celastraceae","Non-threatened native","LC"
+"POLAEM","Polyscias aemiliguineae Bernardi","Araliaceae","Threatened endemic","CR"
+"POLCUT","Polyscias cutispongia (Lam.) Baker","Araliaceae","Threatened endemic","EN"
+"POLREP","Polyscias repanda (DC.) Baker","Araliaceae","Non-threatened native","LC"
+"POLRIV","Polyscias rivalsii Bernardi","Araliaceae","Threatened endemic","CR"
+"POUBOR","Poupartia borbonica J.F. Gmel.","Anacardiaceae","Threatened endemic","CR"
+"PSIBOI","Psiadia boivinii (Klatt) Rob.","Asteraceae","Non-threatened native","LC"
+"PSICAT","Psidium cattleyanum Sabine","Myrtaceae","Invasive alien",NA
+"PSIMAU","Psiloxylon mauritianum (Bouton ex Hook. f.) Baill.","Myrtaceae","Non-threatened native","LC"
+"PTIFRA","Ptisana fraxinea (Sm.) Murdock","Marattiaceae","Non-threatened native","LC"
+"PYRCOM","Pyrostria commersonii J.F. Gmel.","Rosaceae","Threatened endemic","CR"
+"PYRORB","Pyrostria orbicularis A. Rich. ex DC.","Rubiaceae","Non-threatened native","LC"
+"RIVHUM","Rivina humilis L.","Petiveriaceae","Invasive alien",NA
+"RUBALC","Rubus alceifolius Poir.","Rosaceae","Invasive alien",NA
+"SALCOC","Salvia coccinea Buc'hoz ex Etl.","Lamiaceae","Invasive alien",NA
+"SCHTER","Schinus terebinthifolia Raddi","Anacardiaceae","Invasive alien",NA
+"SCOHET","Scolopia heterophylla (Lam.) Sleumer","Salicaceae","Threatened endemic","EN"
+"SCUMYR","Scutia myrtina (Burm. f.) Kurz","Rhamnaceae","Non-threatened native","LC"
+"SEALON","Searsia longipes (Engl.) Moffett","Anacardiaceae","Invasive alien",NA
+"SECDUR","Securinega durissima J.F. Gmel.","Phyllanthaceae","Non-threatened native","LC"
+"SIDBOR","Sideroxylon borbonicum DC.","Sapotaceae","Non-threatened native","LC"
+"SIDMAJ","Sideroxylon majus (C.F. Gaertn.) Baehni","Sapotaceae","Threatened endemic","EN"
+"SMIANC","Smilax anceps Willd.","Smilacaceae","Non-threatened native","LC"
+"SYZCOR","Syzygium cordemoyi Bosser et Cadet","Myrtaceae","Non-threatened native","LC"
+"SYZCYM","Syzygium cymosum (Lam.) DC.","Myrtaceae","Non-threatened native","LC"
+"SYZJAM","Syzygium jambos (L.) Alston","Myrtaceae","Invasive alien",NA
+"TABMAU","Tabernaemontana mauritiana Lam.","Apocynaceae","Non-threatened native","LC"
+"TABPER","Tabernaemontana persicariifolia Jacq.","Apocynaceae","Threatened endemic","CR"
+"TAMELL","Tambourissa elliptica (Tul.) A. DC.","Monimiaceae","Non-threatened native","LC"
+"TECSTA","Tecoma stans (L.) Juss. ex Kunth","Bignoniaceae","Invasive alien",NA
+"TERBEN","Terminalia bentzoe (L.) L. f.","Combretaceae","Threatened endemic","CR"
+"TODASI","Toddalia asiatica (L.) Lam.","Rutaceae","Non-threatened native","LC"
+"TURCAD","Turraea cadetii A.J. Scott","Meliaceae","Threatened endemic","VU"
+"TURTHO","Turraea thouarsiana (Baill.) Cavaco et Keraudren","Meliaceae","Non-threatened native","LC"
+"VACFAR","Vachellia farnesiana (L.) Wight et Arn.","Fabaceae","Non-invasive alien",NA
+"VANPLA","Vanilla planifolia Andrews","Orchidaceae","Non-invasive alien",NA
+"VEPLAN","Vepris lanceolata (Lam.) G. Don","Rutaceae","Non-threatened native","LC"
+"VOLHET","Volkameria heterophylla Vent.","Lamiaceae","Threatened endemic","CR"
+"WEITIN","Weinmannia tinctoria Sm.","Cunoniaceae","Non-threatened native","LC"
+"XYLRIC","Xylopia richardii Boivin ex Baill.","Annonaceae","Non-threatened native","LC"
+"ZANHET","Zanthoxylum heterophyllum (Lam.) Sm.","Rutaceae","Threatened endemic","EN"
