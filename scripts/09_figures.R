@@ -18,7 +18,8 @@ fig3 <- ggplot(data = data4ridges, aes(height = ..density..)) +
   theme(legend.position = "none", axis.title.x.bottom = element_text(hjust = 0.5),
         axis.title.y.left = element_text(hjust = 0.5, size = 12),
         axis.title.x = element_text(hjust = 0.5, size = 12),
-        plot.margin = margin(t = 20)) +
+        plot.margin = margin(t = 20),
+        plot.background = element_rect(fill = "white")) +
   xlab("Mean JSDM residual correlations") + ylab("Probability density") +
   
   stat_density_ridges(data = data4ridges, aes(x = values, y = name, fill = name), 
